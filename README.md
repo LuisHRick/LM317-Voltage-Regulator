@@ -23,7 +23,6 @@ Developed for the *Electronics Laboratory 2* course (LEL2, 4th semester) of the 
 11. [Tools used](#tools-used)
 12. [Safety](#safety)
 13. [Authors](#authors)
-14. [License](#license)
 
 ---
 
