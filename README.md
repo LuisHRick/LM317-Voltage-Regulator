@@ -232,12 +232,6 @@ Instituto Federal de Educação, Ciência e Tecnologia de São Paulo – Campus 
 
 ---
 
-## License
-
-<!-- TODO: choose a license, e.g. CERN-OHL-P for the hardware files and MIT/CC BY 4.0 for the docs -->
-
----
-
 ## References
 
 - BOYLESTAD, R. L.; NASHELSKY, L. *Dispositivos Eletrônicos e Teoria de Circuitos*. 11. ed. Pearson, 2013.
