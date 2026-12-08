@@ -4,7 +4,7 @@ A bench-style adjustable DC power supply built around the **LM317T** linear regu
 
 Developed for the *Electronics Laboratory 2* course (LEL2, 4th semester) of the Bachelor's program in Control and Automation Engineering at **IFSP – Campus São Paulo**, Brazil.
 
-![Finished enclosure](images/enclosure-front.jpg)
+![Finished enclosure](images/enclosure-front.png)
 
 ---
 
@@ -134,7 +134,7 @@ The whole project was built by the team. The PCB was produced from the KiCad des
 
 | Top view | Bottom view |
 |---|---|
-| ![Assembled PCB, top](images/pcb-top.jpg) | ![Machined PCB, bottom](images/pcb-bottom.jpg) |
+| ![Assembled PCB, top](images/pcb-top.png) | ![Machined PCB, bottom](images/pcb-bottom.png) |
 
 - The potentiometer is mounted on the front panel and connected to the board by three wires soldered directly to its pads.
 - The transformer input and the DC output (J2) are connected through two 2-way terminal blocks.
@@ -142,7 +142,7 @@ The whole project was built by the team. The PCB was produced from the KiCad des
 
 | Internal layout | Front panel | Engraving |
 |---|---|---|
-| ![Inside](images/internal-layout.jpg) | ![Front](images/enclosure-front.jpg) | ![Side](images/engraving.jpg) |
+| ![Inside](images/internal-layout.png) | ![Front](images/enclosure-front.png) | ![Side](images/engraving.png) |
 
 > At the time of the report, the PCB sat on an internal support without permanent fixing, and the on/off switch was also not yet fixed, pending final inspection by the instructors.
 
